@@ -62,3 +62,4 @@ Set the DAC character to around a third of its range on day one and leave it the
 Arturia and Emulator II are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Arturia.
 
 <!-- m:774b2fce08 -->
+
